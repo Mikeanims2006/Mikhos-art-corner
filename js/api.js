@@ -1,5 +1,5 @@
 // js/api.js
-const BASE_URL = 'https://api.jikan.moe/v4'; 
+const BASE_URL = 'https://api.tenrai.org/v1'; // was 'https://api.jikan.moe/v4'
 
 /**
  * Core fetch utility with built-in response checking
